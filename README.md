@@ -8,7 +8,3 @@ Code and data for evaluating AlphaFold3 and ESM3 structural predictions and ANM 
 
 `scripts/run_anm_overlap.py` runs ProDy ANM analysis and generates mode overlap results.
 
-```bash
-python scripts/run_anm_overlap.py
-
-The script reads aligned structures from prediction_ready/
