@@ -1,5 +1,5 @@
 # AF3_ESM3
 Code and data for evaluating AlphaFold3 and ESM3 structural predictions and ANM dynamics against crystal protein structures.
 
-- [`data_summary.csv`](results/data_summary.csv): Per-pair metadata and structural/ANM analysis results for the 120 WT–mutant systems.
+- [`data_summary.csv`](results/data_summary.csv): Per pair metadata and structural/ANM analysis results for the 120 WT–mutant systems.
 - [`bfactors_anm.pdf`](results/bfactors_anm.pdf): Summary PDF comparing experimental Cα B-factors with flexibility derived from the first 20 PDB-based ANM modes.
